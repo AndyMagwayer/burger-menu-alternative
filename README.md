@@ -1,5 +1,13 @@
 # Burger Menu Alternative
 
+## Project overview
+
+A standalone layout with a burger button and a side menu.
+
+Use the burger control twice to open and close the side menu. `toggleMenu()` and the side-menu styles are inline in `index.html`; the linked `script.js` is empty.
+
+**Project files:** [index.html](./index.html)
+
 This is a simple demonstration of a burger menu alternative using HTML, CSS, and JavaScript.
 
 ## Features
