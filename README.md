@@ -1,5 +1,11 @@
 # Burger Menu Alternative
 
+## Sidebar state and accessibility
+
+The inline styles in [index.html](index.html) start the 200 px sidebar offscreen with `left: -200px`. The click handler adds the `.close` class to bring it to `left: 0`, despite the class name; removing it hides the sidebar again.
+
+The trigger is a clickable `div`, not a keyboard-focusable button. Use this as a pointer interaction example; before reusing it as real navigation, check that a button can receive focus and report the open state.
+
 This is a simple demonstration of a burger menu alternative using HTML, CSS, and JavaScript.
 
 ## Features
