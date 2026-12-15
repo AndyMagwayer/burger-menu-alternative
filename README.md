@@ -1,3 +1,9 @@
+## Find the sidebar entry point
+
+The HTML identifies the navigation panel with `id="sidebar"` and includes an inline script. When changing that identifier, check the inline script as well as the markup; renaming only the element can disconnect the toggle.
+
+**Source to inspect:** [`index.html`](index.html).
+
 # Burger Menu Alternative
 
 This is a simple demonstration of a burger menu alternative using HTML, CSS, and JavaScript.
