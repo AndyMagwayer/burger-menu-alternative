@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## What is and is not linked in this demo
+
+The [entry page](index.html) requests `style.css`, but the checkout contains [main.css](main.css) instead. The sidebar can still render because its rules are inline. Home, About and Contact are currently plain list items without links; this is a panel demo rather than a working page router.
