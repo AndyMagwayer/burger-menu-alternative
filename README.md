@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Preserve the panel’s width-to-offset relationship
+
+The inline rules in [index.html](index.html) use the same 200px magnitude for panel width and negative hidden offset. If widening the menu, adjust both values together or the closed panel can remain partly onscreen. Test closed and open states at a narrow width.
