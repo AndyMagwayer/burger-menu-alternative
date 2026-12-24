@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Offscreen panel is positioned relative to its opener
+
+The inline `.burger-menu` rule in [index.html](index.html) uses `position: relative; display: inline-block`, while `.side-menu` is absolutely positioned with `top: 0`. This means the panel follows the opener's origin, not the viewport. If relocating the burger control to a header, check that the panel starts where expected and remains visible; a viewport-anchored drawer requires different positioning.
