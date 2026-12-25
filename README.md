@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## The open drawer can cover its own trigger
+
+The inline styles in [index.html](index.html) position the open `.side-menu` at the same top-left origin as its clickable `.burger-icon`; the panel is later in the markup and occupies 200px of width. Check that the opener remains clickable in the open state. If it is covered by the panel, provide a distinct close control within the drawer or deliberately layer the opener above it.
