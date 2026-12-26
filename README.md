@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Prevent the closed drawer from extending the scrollable page
+
+The side panel in [index.html](index.html) is `position: absolute; height: 100vh; top: 0` inside an inline-block opener, not a top-level viewport container. Because the opener can sit below the viewport origin, the full-height panel can extend below the bottom even when hidden horizontally. Inspect document scroll height with the panel hidden and shown, especially if moving the opener into a taller header; use an available-height constraint rather than assuming 100vh starts at the viewport top.
