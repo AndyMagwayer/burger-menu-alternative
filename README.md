@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Provide keyboard access to the opener
+
+In [index.html](index.html) the hamburger is a plain `div` with an inline click handler. It is not in the native Tab order and has no built-in Enter or Space activation. A future revision can use a button for the opener and update its `aria-expanded` value with the `.close` class applied to the sidebar. Test both keyboard activation and the announced state.
