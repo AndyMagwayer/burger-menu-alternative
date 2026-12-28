@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Provide a narrow-screen layout viewport
+
+[index.html](index.html) omits a viewport meta declaration. The 200px drawer is authored in CSS pixels, but mobile browsers may lay out the page using a wider virtual viewport. If adapting this demo to mobile, include a normal device-width viewport declaration and check that the opening panel occupies the intended portion of a 320px or 375px screen.
