@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Plan a reduced-motion drawer variant
+
+The inline `.side-menu` rules in [index.html](index.html) animate `left` for 0.3s on every toggle and do not distinguish the reduced-motion preference. A future variant can retain the same open/closed positions while disabling the transition under `prefers-reduced-motion: reduce`; test that the class still changes the visible panel immediately in that mode.
