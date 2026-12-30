@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Keep list semantics when moving the menu into navigation
+
+[index.html](index.html) places Home, About and Contact in a `ul` without a navigation landmark. When supplying real destinations in a future revision, keep the list and wrap it in an appropriately named `nav` element; test that landmark navigation finds it without relying on the panel's background color.
