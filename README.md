@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Declare a character encoding for the menu glyph
+
+[index.html](index.html) embeds the literal hamburger character `☰` but has no `meta charset` declaration. If this standalone HTML is served without an explicit charset, correct decoding depends on browser/server defaults. Declare UTF-8 early in the head and compare loading the entry locally and over a static server before replacing the icon.
