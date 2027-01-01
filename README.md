@@ -43,3 +43,7 @@ To use the burger menu alternative, follow these steps:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file fo
 mine
+
+## Offscreen placement is not semantic hiding
+
+The inline `.side-menu` rule in [index.html](index.html) moves the list to a negative `left` position when closed; it does not remove its contents from the accessibility tree. Before converting the list to a real menu, synchronize the closed state with semantic hiding and ensure any newly added links are out of the keyboard order while closed. Test screen-reader navigation with the panel closed and open.
